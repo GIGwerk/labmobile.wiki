@@ -9,7 +9,8 @@ Things that must stay with the Labmobile (security)
 
 Things that must stay with the Labmobile (necessary for functioning, expensive or just dear to the owner)
 
-* Extension Cord + Cable Drum (blue)
+* Extension Cords: 1 very long, 1 with a triple socket
+* Cable Drum (blue)
 * Power Cable to connect Labmobile socket with power outlet
 * Box full of miscellanous things (latches for doors, etc) labelled "Labmobile" (in the back)
 * Cleaning materials: Small brrom and shovel, bucket, towels 
