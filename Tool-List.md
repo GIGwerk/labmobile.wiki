@@ -1,20 +1,20 @@
 Things that must stay with the Labmobile (security)
 
 * Fire extinguisher
-* Wagenheber (incl. Stange)
-* 2x20L Diesel Kanister
+* Jack (incl. metal bar)
+* 2x20L Diesel Canister
 * Funnel
-* Verbandskasten
-* 3x Sicherheitsweste
+* First Aid Kit
+* 3x Safety Jacket
 
 Things that must stay with the Labmobile (necessary for functioning, expensive or just dear to the owner)
 
-* Verlängerungskabel / Kabeltrommel blau
-* Electricity Cable to connect Labmobile with socket
+* Extension Cord + Cable Drum (blue)
+* Power Cable to connect Labmobile socket with power outlet
 * Box full of miscellanous things (latches for doors, etc) labelled "Labmobile" (in the back)
-* Cleaning materials: Besen, Schaufel, Eimer, Handtücher 
-* Blanket and pillows, Bezüge
-* Boxes and Körbe
+* Cleaning materials: Small brrom and shovel, bucket, towels 
+* Blanket and pillows, covers
+* Boxes and Baskets
 
 
 The Labmobile has these Tools & Equipment today - feel free to use: 
@@ -23,16 +23,16 @@ The Labmobile has these Tools & Equipment today - feel free to use:
 * WD40
 * Melkfett
 * Spray Glue
-* Werzeugkasten, voll
+* Toolbox
 * Saw Wisent rapid
-* Satz Imbus-Schlüssel
+* Set of Imbus Wrenches
 * Set of Screws 560 pieces
 * Set of Screws 800 pieces
-* Wasserwaage
+* Level
 * Cutter
-* Metallschere
-* Kabelbinder
-* Feile
+* Metal Scissors
+* Cable Ties
+* Rasp
 * Kneifzange
 * Zollstock
 * Lochzange
